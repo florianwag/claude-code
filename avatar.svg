@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <clipPath id="circle"><circle cx="200" cy="200" r="200"/></clipPath>
+  </defs>
+  <g clip-path="url(#circle)">
+    <rect width="400" height="400" fill="#cfe3f1"/>
+    <!-- Schultern -->
+    <path d="M40 400 Q50 295 200 290 Q350 295 360 400 Z" fill="#4a6fa5"/>
+    <!-- Hals -->
+    <rect x="170" y="240" width="60" height="62" rx="12" fill="#e8b996"/>
+    <!-- Ohren -->
+    <ellipse cx="120" cy="190" rx="13" ry="22" fill="#e8b996"/>
+    <ellipse cx="280" cy="190" rx="13" ry="22" fill="#e8b996"/>
+    <!-- Kopf -->
+    <ellipse cx="200" cy="185" rx="82" ry="98" fill="#f1c6a5"/>
+    <!-- Haare -->
+    <path d="M115 175 Q108 85 200 80 Q292 85 285 175 Q270 120 200 118 Q130 120 115 175 Z" fill="#6b4a32"/>
+    <!-- Augenbrauen -->
+    <path d="M148 158 Q166 148 184 156" stroke="#5a3d29" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M216 156 Q234 148 252 158" stroke="#5a3d29" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <!-- Augen -->
+    <ellipse cx="166" cy="185" rx="11" ry="8" fill="#fff"/>
+    <ellipse cx="234" cy="185" rx="11" ry="8" fill="#fff"/>
+    <circle cx="166" cy="185" r="5.5" fill="#4b3621"/>
+    <circle cx="234" cy="185" r="5.5" fill="#4b3621"/>
+    <!-- Nase -->
+    <path d="M200 190 Q192 220 190 226 Q200 232 210 226" stroke="#c99674" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Mund -->
+    <path d="M172 252 Q200 270 228 252" stroke="#a5524a" stroke-width="5" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>
